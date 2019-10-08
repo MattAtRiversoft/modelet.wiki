@@ -160,15 +160,31 @@ ENGINE = InnoDB
 CHARACTER SET utf8 COLLATE utf8_general_ci;
 }}}
 Please note that each field's data type should be the same with Java type.
-|| *Java Type* || *Database Data Type* ||
-|| String || varchar, char ||
-|| Date || datetime ||
-|| Long, long || bigint ||
-|| BigDecimal || decimal, number ||
-|| Boolean, boolean || boolean, bit ||
-|| Enum || String ||
-|| Array of Enum || String ||
-
+{|
+! style="text-align:left;"| *Java Type*
+! *Database Data Type*
+|-
+|String
+|varchar, char
+|-
+| Date 
+|datetime
+|-
+|Long, long
+|bigint
+|-
+|BigDecimal 
+|decimal, number
+|-
+| Boolean, boolean 
+|boolean, bit
+|-
+|Enum 
+|String 
+|-
+|Array of Enum 
+|String 
+|}
 == Step 3. Define Logic Class ==
 _*Modelet*_ has a default logic class implementation for you to retrieve entity from database and persist entity content into database as well. You can write your own logic class, and use Spring injection to use _*Modelet*_ utility. Here is a StudentLogic implementation used to get all students data and save student data into database.
 {{{
