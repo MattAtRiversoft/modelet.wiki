@@ -241,9 +241,5 @@ Spring bean "defaultModel" is mapped to *modelet.model.DefaultModel* class that 
 == Step 4. Execute Your Code ==
 With one XML definition and two Java class implementation, now you can unit test your code which has Spring context environment or migrate them into your web application. A demo web application will be delivered soon.
 
-=Source=
-Please use Subversion to checkout latest source code. Following is the URL:
-[http://modelet.googlecode.com/svn/trunk/ http://modelet.googlecode.com/svn/trunk/]
-
 =Issue or Request=
-Please email [mailto:service@riversoft.com.tw service@riversoft.com.tw] for any issue report or feature requests.
+Please email [mailto:support@riversoft.com.tw support@riversoft.com.tw] for any issue report or feature request.
